@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mohsen Salari | Senior Software Engineer, Backend &amp; Applied AI</title>
+<meta name="description" content="Mohsen Salari, senior software engineer building high-load Python backends, PostgreSQL architectures, MCP servers, ChatGPT Apps SDK widgets, and evaluated AI agents." />
+<meta name="author" content="Mohsen Salari" />
+<meta name="keywords" content="Mohsen Salari, senior backend engineer, distributed systems, AI engineering, Python, Django, FastAPI, PostgreSQL, AWS, AI agents, PydanticAI, MCP, ChatGPT Apps SDK, MLflow, LLM evaluation" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#fff" />
+<link rel="canonical" href="https://mohsensalare.ir/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Mohsen Salari" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://mohsensalare.ir/" />
+<meta property="og:title" content="Mohsen Salari | Senior Software Engineer, Backend &amp; Applied AI" />
+<meta property="og:description" content="Mohsen Salari, senior software engineer building high-load Python backends, PostgreSQL architectures, MCP servers, ChatGPT Apps SDK widgets, and evaluated AI agents." />
+<meta property="og:image" content="https://mohsensalare.ir/assets/img/mohsen.jpg" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mohsen Salari | Senior Software Engineer, Backend &amp; Applied AI" />
+<meta name="twitter:description" content="Mohsen Salari, senior software engineer building high-load Python backends, PostgreSQL architectures, MCP servers, ChatGPT Apps SDK widgets, and evaluated AI agents." />
+<meta name="twitter:image" content="https://mohsensalare.ir/assets/img/mohsen.jpg" />
+
+<script>
+(function(){
+  var d=document.documentElement;
+  var t=localStorage.getItem("theme");
+  if(t==="dark"||t==="light")d.setAttribute("data-theme",t);
+  function gc(n){var m=document.cookie.match(new RegExp("(?:^|; )"+n+"=([^;]*)"));return m?decodeURIComponent(m[1]):"";}
+  var ir=gc("ms_ir")==="1";
+  var saved=gc("ms_lang");
+  if(ir)d.setAttribute("data-ir","1");
+  var lang=(saved==="fa"||saved==="en")?saved:(ir?"fa":"en");
+  if(lang==="fa"){d.lang="fa";d.dir="rtl";}
+})();
+</script>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23145849'/><text x='50' y='67' font-size='48' font-family='sans-serif' font-weight='700' fill='%23ffffff' text-anchor='middle'>MS</text></svg>" />
+<link rel="stylesheet" href="assets/css/style.css?v=17" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohsen Salari",
+  "url": "https://mohsensalare.ir/",
+  "image": "https://mohsensalare.ir/assets/img/mohsen.jpg",
+  "jobTitle": "Senior Software Engineer",
+  "email": "mailto:mohsensalare@gmail.com",
+  "knowsAbout": ["Python", "Django", "FastAPI", "Go", "PostgreSQL", "PostGIS", "Redis", "Kafka", "AWS", "AI Agents", "Model Context Protocol", "ChatGPT Apps SDK", "LLM Evaluation", "MLflow", "Observability"],
+  "sameAs": [
+    "https://github.com/mohsensalare",
+    "https://www.linkedin.com/in/mohsensalare"
+  ]
+}
+</script>
+</head>
+<body id="top">
+<div class="portfolio">
+  <header class="profile" id="overview">
+    <div class="portrait">
+      <img src="assets/img/mohsen.jpg" alt="Mohsen Salari" width="90" height="90">
+      <div class="portrait-controls">
+        <button class="lang-btn" id="langBtn" type="button" aria-label="تغییر زبان به فارسی" hidden>فا</button>
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+      </div>
+    </div>
+    <h1>Mohsen Salari</h1>
+    <p class="role">Senior Software Engineer <span>Backend &amp; Applied AI</span></p>
+    <p class="intro">6+ years designing and running production Python backends and applied AI systems for real estate platforms, multi-branch retail chains, and public services. Focused on system design, query optimization, concurrency control, and reliable AI output quality.</p>
+    <div class="actions">
+      <a class="btn-solid" href="mailto:mohsensalare@gmail.com">Email me ↗</a>
+      <a class="btn-outline" href="assets/MohsenSalari-Resume.pdf?v=21" target="_blank" rel="noopener">Résumé ↗</a>
+    </div>
+    <nav aria-label="Main">
+      <a href="#lab">Case studies</a>
+      <a href="#work">Experience</a>
+      <a href="#projects">Products</a>
+      <a href="#ai-systems">Engineering &amp; AI</a>
+      <a href="#opensource">Open source</a>
+      <a href="#writing">Writing</a>
+    </nav>
+    <div class="social">
+      <a href="https://github.com/mohsensalare" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/mohsensalare" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="services" aria-labelledby="help">
+      <h2 id="help">Engineering focus</h2>
+      <a href="#lab">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="6" rx="1.5"/><rect x="2" y="16" width="8" height="6" rx="1.5"/><rect x="14" y="16" width="8" height="6" rx="1.5"/><path d="M12 8v4M6 16v-4h12v4"/></svg>
+        <div>
+          <h3>System design and performance at scale</h3>
+          <p>I design backend architectures that stay fast and predictable as traffic grows: clean data modeling, query optimization, multi-layer caching, concurrency control, and resilient failure boundaries.</p>
+        </div>
+        <span aria-hidden="true">↘</span>
+      </a>
+      <a href="#work">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3.5"/><path d="M2 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 4a3.5 3.5 0 0 1 0 6.5M18 14a6 6 0 0 1 4 5.5"/></svg>
+        <div>
+          <h3>Production reliability, security, and quality</h3>
+          <p>Automated testing, structured logging, monitoring and alerting, security controls, and reliable backups ship alongside every feature to protect product quality and keep delivery dependable.</p>
+        </div>
+        <span aria-hidden="true">↘</span>
+      </a>
+      <a href="#ai-systems">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H5v16h14v-7M9 12l3 3 9-10"/></svg>
+        <div>
+          <h3>Production AI agents, MCP, and LLM evaluation</h3>
+          <p>I engineer LLM workflows with prompt versioning, permissioned MCP tools, interactive <strong>ChatGPT Apps SDK</strong> widgets, context and memory management, prompt-injection and data-leak protection, token efficiency, and automated <strong>MLflow evaluation</strong> via code assertions and LLM-as-Judge.</p>
+        </div>
+        <span aria-hidden="true">↘</span>
+      </a>
+    </section>
+
+    <section class="chapter engineering" id="lab" aria-labelledby="lab-heading">
+      <div class="chapter-head">
+        <div>
+          <p class="chapter-tag">Engineering case studies</p>
+          <h2 id="lab-heading">Inside Kotook</h2>
+        </div>
+        <div class="lab-tabs" role="tablist" aria-label="Kotook case studies">
+          <button type="button" role="tab" id="lab-tab-api" aria-selected="true" aria-controls="lab-api">API performance</button>
+          <button type="button" role="tab" id="lab-tab-ai" aria-selected="false" aria-controls="lab-ai">AI review</button>
+        </div>
+      </div>
+
+      <div class="lab-frame" id="lab-api" role="tabpanel" aria-labelledby="lab-tab-api">
+        <h3>How we absorbed 2.6× traffic on the same AWS servers</h3>
+        <p>Instead of adding instances, we froze Sentry APM baselines and stripped wasted database, connection, and storage work from hot request paths.</p>
+        <figure class="comparison" aria-label="Kotook production before and after metrics measured in Sentry APM">
+          <figcaption class="cmp-head">
+            <span>Sentry APM production benchmark · Same AWS cluster</span>
+            <span class="cmp-chip">Zero extra instances</span>
+          </figcaption>
+          <div class="cmp-grid">
+            <div class="cmp-card is-growth">
+              <div class="cmp-top">
+                <span class="cmp-label">Traffic absorbed</span>
+                <strong class="cmp-val">2.6×</strong>
+              </div>
+              <div class="cmp-bars" aria-hidden="true">
+                <div class="cmp-row"><em>Before</em><div class="cmp-track"><i style="width:38.5%" class="cmp-before"></i></div></div>
+                <div class="cmp-row"><em>After</em><div class="cmp-track"><i style="width:100%" class="cmp-after"></i></div></div>
+              </div>
+              <p class="cmp-sub">Sustained on the same EC2/RDS hardware</p>
+            </div>
+
+            <div class="cmp-card">
+              <div class="cmp-top">
+                <span class="cmp-label">Homepage API p95</span>
+                <strong class="cmp-val">-95%</strong>
+              </div>
+              <div class="cmp-bars" aria-hidden="true">
+                <div class="cmp-row"><em>Before</em><div class="cmp-track"><i style="width:100%" class="cmp-before"></i></div></div>
+                <div class="cmp-row"><em>After</em><div class="cmp-track"><i style="width:5%" class="cmp-after"></i></div></div>
+              </div>
+              <p class="cmp-sub">690 ms → 35 ms · Redis cache (hit rate 44% → 90%)</p>
+            </div>
+
+            <div class="cmp-card">
+              <div class="cmp-top">
+                <span class="cmp-label">Backend p95 latency</span>
+                <strong class="cmp-val">-61%</strong>
+              </div>
+              <div class="cmp-bars" aria-hidden="true">
+                <div class="cmp-row"><em>Before</em><div class="cmp-track"><i style="width:100%" class="cmp-before"></i></div></div>
+                <div class="cmp-row"><em>After</em><div class="cmp-track"><i style="width:39%" class="cmp-after"></i></div></div>
+              </div>
+              <p class="cmp-sub">758 ms → 299 ms · search p95 1,232 → 447 ms (-64%)</p>
+            </div>
+
+            <div class="cmp-card">
+              <div class="cmp-top">
+                <span class="cmp-label">Backend p99 latency</span>
+                <strong class="cmp-val">-66%</strong>
+              </div>
+              <div class="cmp-bars" aria-hidden="true">
+                <div class="cmp-row"><em>Before</em><div class="cmp-track"><i style="width:100%" class="cmp-before"></i></div></div>
+                <div class="cmp-row"><em>After</em><div class="cmp-track"><i style="width:34%" class="cmp-after"></i></div></div>
+              </div>
+              <p class="cmp-sub">3,865 ms → 1,295 ms · DB connect ~19 → 0.5 ms</p>
+            </div>
+          </div>
+          <div class="cmp-legend">
+            <span><i class="lg-before"></i>Before optimization (frozen Sentry baseline)</span>
+            <span><i class="lg-after"></i>After SQL, pooling, Redis &amp; S3 caching</span>
+          </div>
+        </figure>
+        <div class="decisions">
+          <details open><summary>01 · Measure <span>Where did requests spend time?</span></summary>
+            <p>We froze 30-day Sentry APM baselines and traced SQL spans across hot endpoints. Three root causes stood out: a wide 35-column <code>SELECT DISTINCT</code> over geometry and JSONB fields on listing search (1,232 ms p95), ~19 ms per-request PostgreSQL connect handshakes, and live S3 <code>HeadObject</code> calls inside project detail responses (worst case 47 s).</p></details>
+          <details><summary>02 · Change <span>What work did we eliminate?</span></summary>
+            <p>Rewrote listing search to deduplicate bare <code>id</code>s first and hydrate pages via <code>pk__in</code> with correlated <code>Subquery</code> counts (single-query SQL time dropped 101 → 28 ms; skipped <code>pg_trgm</code> GIN after <code>EXPLAIN</code> proved the score predicate was not sargable). Added <code>psycopg3</code> pooling (~19 → 0.5 ms), stored file sizes in Postgres (detail p95 359 → 183 ms, worst 0.7 s), added version-keyed Redis <code>cache_page</code> (homepage p95 690 → 35 ms), and backfilled 4-hour browser caching across ~23,300 S3 images.</p></details>
+          <details><summary>03 · Verify <span>How did we prove it held?</span></summary>
+            <p>Compared matching post-deploy Sentry windows under higher traffic on the same cluster: whole-backend p95 dropped 758 → 299 ms, p99 dropped 3,865 → 1,295 ms, and Sentry's non-2xx transaction rate (including 4xx/429 responses) fell 3.7% → 1.8%. Added automated SQL regression tests asserting no wide <code>SELECT DISTINCT</code> can return.</p></details>
+        </div>
+      </div>
+
+      <div class="lab-frame" id="lab-ai" role="tabpanel" aria-labelledby="lab-tab-ai" hidden>
+        <h3>Which AI edits reach the property catalog?</h3>
+        <p>In Kotook's catalog validation pipeline, staff approved <strong>2,400+ of 3,600+ AI-proposed updates (~66% acceptance)</strong> backed by 37,000+ verbatim source quotes. Every proposal links to its exact quote and waits for sign-off, guarded by row locks against stale writes and one-click undo.</p>
+        <p>Try approving the verified date or inspecting the blocked price below (sample data).</p>
+        <div class="lab-bar">
+          <div class="load-group" role="group" aria-label="Agent test case">
+            <span class="lab-micro">Test case</span>
+            <button type="button" class="seg-btn is-on" data-ai-case="grounded">Verified date</button>
+            <button type="button" class="seg-btn" data-ai-case="hallucinated">Unsupported price</button>
+          </div>
+          <span class="health-badge is-ok" id="aiBadge">READY FOR REVIEW</span>
+        </div>
+
+        <!-- Case 1: Grounded -->
+        <div class="ai-case" id="aiCaseGrounded">
+          <div class="pipe-steps">
+            <div class="ps is-pass"><span>01 Source</span><b>Official filing</b></div>
+            <div class="ps is-pass"><span>02 Proposal</span><b>New date</b></div>
+            <div class="ps is-pass"><span>03 Evidence</span><b>Quote verified</b></div>
+            <div class="ps is-gate"><span>04 Listing</span><b id="listingStatus">Awaiting staff</b></div>
+          </div>
+
+          <div class="diff-panel">
+            <div class="diff-head">
+              <code>Handover date</code>
+              <span class="diff-old">Q4 2026</span>
+              <span aria-hidden="true">→</span>
+              <span class="diff-new">Q2 2027</span>
+            </div>
+            <p class="diff-quote">Sample filing · "Updated completion schedule: Q2 2027."</p>
+            <div class="diff-actions">
+              <span class="approval-state is-wait" id="approvalState" aria-live="polite">Pending staff sign-off</span>
+              <div class="diff-btns">
+                <button type="button" class="act-primary" id="approveBtn">Approve edit</button>
+                <button type="button" class="act-ghost" id="revertBtn" hidden>Undo edit</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 2: Hallucinated -->
+        <div class="ai-case" id="aiCaseHallucinated" hidden>
+          <div class="pipe-steps">
+            <div class="ps is-pass"><span>01 Source</span><b>Price list</b></div>
+            <div class="ps is-pass"><span>02 Proposal</span><b>Lower price</b></div>
+            <div class="ps is-fail"><span>03 Evidence</span><b>No source match</b></div>
+            <div class="ps is-fail"><span>04 Listing</span><b>Unchanged</b></div>
+          </div>
+
+          <div class="diff-panel is-blocked">
+            <div class="diff-head">
+              <code>Starting price</code>
+              <span class="diff-old">AED 1,450,000</span>
+              <span aria-hidden="true">→</span>
+              <span class="diff-bad">AED 1,190,000 (unverified)</span>
+            </div>
+            <p class="diff-quote">Sample price list · "Starting price: AED 1,450,000." The agent proposed AED 1,190,000. The source contains no evidence for that amount.</p>
+            <div class="diff-actions">
+              <span class="approval-state is-err">Blocked. The original price stays on the listing.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="work" aria-labelledby="work-heading">
+      <div class="chapter-head">
+        <div>
+          <p class="chapter-tag">6+ years · Real estate, retail &amp; public services</p>
+          <h2 id="work-heading">Work experience</h2>
+        </div>
+        <a href="assets/MohsenSalari-Resume.pdf?v=21" target="_blank" rel="noopener" class="quiet-link">View résumé ↗</a>
+      </div>
+
+      <div class="exp-list" id="about">
+        <article class="exp-entry">
+          <header>
+            <div>
+              <h3>Senior Backend &amp; Applied AI Engineer</h3>
+              <p><a href="https://kotook.ae" target="_blank" rel="noopener">Kotook ↗</a> · Dubai · Remote</p>
+            </div>
+            <span>Apr 2024 - Present</span>
+          </header>
+          <ul style="margin-top:16px">
+            <li id="platform">Designed and built Kotook’s marketplace backend with the team. Optimized listings for search engines and enabled live price comparisons in ChatGPT through MCP.</li>
+            <li id="ai">Developed a CRM for WhatsApp and Instagram with <strong>54 MCP tools</strong>. Used MLflow traces and adversarial tests to check whether the AI assistant could bypass access controls.</li>
+            <li>Designed a pipeline to validate and analyze <strong>2.8M+ sales and rental records</strong> from the Dubai Land Department before publishing <strong>85,400+ market statistics</strong> on Kotook.</li>
+            <li>Managed AWS upgrades, CI/CD and database backups. Used Sentry traces to tune PostgreSQL queries and Redis caching, cutting p95 latency by <strong>61%</strong> and p99 by <strong>66%</strong>.</li>
+            <li>Used Claude Code, Codex and Google Antigravity to write and test code faster, then shared what worked best with teammates.</li>
+          </ul>
+          <details>
+            <summary>Observability, DayToDay migration and mobile apps</summary>
+            <ul>
+              <li>Established SLIs, SLOs, Prometheus/Grafana/Loki alerts, and Sentry APM baselines, turning production incidents into permanent CI regression tests.</li>
+              <li>Rebuilt DayToDay Properties onto Next.js (upgraded to 16.5 with Go routing), Prisma 7, and ISR, hitting Desktop Lighthouse 98 and 100 across Accessibility, Best Practices, and SEO.</li>
+              <li>Shipped Kotook's iOS and Android companion apps solo on Kotlin Multiplatform with native SwiftUI and Android views and a page-aware AI assistant.</li>
+            </ul>
+            <p class="stack-inline">Python · Django/DRF · PostgreSQL · PostGIS · Redis · Go · Next.js 16.5 · AWS · PydanticAI · MCP · ChatGPT Apps SDK · MLflow · OpenTelemetry</p>
+          </details>
+        </article>
+
+        <article class="exp-entry">
+          <header>
+            <div>
+              <h3>Senior Backend Engineer</h3>
+              <p><a href="https://zoomaoutlet.com" target="_blank" rel="noopener">Zooma Outlet ↗</a> · Remote · Additional platform work in 2026</p>
+            </div>
+            <span>Apr 2022 - Mar 2024</span>
+          </header>
+          <ul style="margin-top:16px">
+            <li>Rebuilt the store in Django and Next.js with the team and migrated WordPress data without interrupting sales. Checkout experiments with the commercial team cut abandoned carts by <strong>13%</strong>.</li>
+            <li>Built the shopping cart, checkout, returns, discounts and loyalty rewards. Store managers can track sales and inventory across <strong>4 branches and 4 warehouses</strong> from one dashboard.</li>
+            <li id="payments">Built payment verification and item-level discount allocation for <strong>Buy with Digikala</strong>, one of <strong>6 external services</strong> integrated for payments, shipping, accounting and SMS.</li>
+            <li>Measured API performance with <strong>1,000 simulated users</strong> in Locust. The suite of <strong>1,500+ automated tests</strong> covers payment failures, access controls and race conditions.</li>
+            <li>Managed on-premises servers and automated off-site backups <strong>every four hours</strong>. Set up Grafana for Prometheus metrics and Loki logs, and Sentry for application errors.</li>
+          </ul>
+          <details>
+            <summary>POS unification, reconciliation and purchase reminders</summary>
+            <ul>
+              <li>Unified in-store POS across four branches with the online store on one shared PostgreSQL inventory ledger.</li>
+              <li>Added automated payment reconciliation jobs to resolve pending orders whenever an upstream gateway returned an ambiguous callback.</li>
+              <li>Built a <code>django-dbtasks</code> purchase-reminder and back-in-stock subsystem with send-time windows, cooldowns, and audience filters.</li>
+            </ul>
+            <p class="stack-inline">Python · Django REST · PostgreSQL · Next.js · Docker · Nginx · Locust · Prometheus · Grafana · Loki</p>
+          </details>
+        </article>
+
+        <article class="exp-entry">
+          <header>
+            <div>
+              <h3>Backend Engineer</h3>
+              <p>Faza Zaman Hormozgan</p>
+            </div>
+            <span>Jun 2020 - Mar 2022</span>
+          </header>
+          <ul style="margin-top:16px">
+            <li>Built FastAPI services for wallet top-ups and transfers, plus separate APIs to calculate and collect municipal fees.</li>
+            <li>Proposed and built a single Android POS terminal with the hardware team so buses could use one device for GPS tracking and payments by bank card or citizen card.</li>
+            <li>Used MQTT to monitor building equipment and designed the RFID asset tracking backend for RedTail, showcased at <strong>GITEX Global</strong> in Dubai.</li>
+          </ul>
+          <details>
+            <summary>Event processing and production operations</summary>
+            <ul>
+              <li>Configured manual-acknowledgment RabbitMQ workers for waste collection so pickup requests survived worker restarts without message loss.</li>
+              <li>Built centralized logging, uptime alerting, and recovery runbooks across public-facing municipal services.</li>
+            </ul>
+            <p class="stack-inline">Python · Django REST · PostgreSQL · RabbitMQ · FastAPI · MQTT · Android POS · Linux · CI/CD</p>
+          </details>
+        </article>
+      </div>
+
+      <div class="stack-compact" aria-label="Core technical toolkit">
+        <div><span>Backend</span><p>Python · Django · DRF · FastAPI · asyncio · Go · PostgreSQL · PostGIS · Redis · Kafka · Celery · RabbitMQ</p></div>
+        <div><span>Applied AI</span><p>PydanticAI · MCP · ChatGPT Apps SDK · OpenAI &amp; Gemini APIs · tool calling · structured outputs · pgvector · MLflow</p></div>
+        <div><span>Cloud &amp; Ops</span><p>AWS (EC2, RDS, S3, Lambda) · Docker · Nginx · GitHub Actions · pytest · Locust · Prometheus · Grafana · Loki · Sentry · OpenTelemetry · WAF · RBAC</p></div>
+        <div><span>Frontend</span><p>Next.js 16.5 · React 19 · TypeScript · Tailwind CSS · Mapbox · Leaflet</p></div>
+      </div>
+    </section>
+
+    <section class="chapter" id="projects" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Products &amp; platforms</h2>
+      <div class="gallery">
+        <article class="product">
+          <a href="https://kotook.ae/" target="_blank" rel="noopener">
+            <div class="preview kotook"><img src="assets/img/products/kotook.webp?v=2" alt="Kotook property listing page"></div>
+            <h3>Kotook <span aria-hidden="true">↗</span></h3>
+            <span class="domain">kotook.ae</span>
+          </a>
+          <p>UAE property marketplace and AI data platform on AWS combining live Dubai Land Department analytics, an interactive ChatGPT Apps SDK MCP server, and audited research agents.</p>
+          <dl class="product-stats">
+            <div><dt>Dubai Land Dept. records ingested</dt><dd>2.8M+</dd></div>
+            <div><dt>UAE projects scored (Greenness Index v3)</dt><dd>700+</dd></div>
+            <div><dt>Staff-approved AI catalog updates</dt><dd>2,400+</dd></div>
+          </dl>
+        </article>
+
+        <article class="product">
+          <a href="https://zoomaoutlet.com/" target="_blank" rel="noopener">
+            <div class="preview zooma"><img src="assets/img/products/zooma.webp" alt="Zooma Outlet online storefront"></div>
+            <h3>Zooma Outlet <span aria-hidden="true">↗</span></h3>
+            <span class="domain">zoomaoutlet.com</span>
+          </a>
+          <p>Multi-branch retail platform uniting online checkout and in-store POS across four branches and four warehouses on Django REST, PostgreSQL, and Next.js.</p>
+          <dl class="product-stats">
+            <div><dt>Peak single-day paid orders</dt><dd>600+</dd></div>
+            <div><dt>CDN edge requests (~9 months)</dt><dd>250M+</dd></div>
+            <div><dt>Unique annual visitors</dt><dd>2M+</dd></div>
+          </dl>
+        </article>
+
+        <article class="product private">
+          <div>
+            <h3>Kotook CRM</h3>
+            <strong class="domain" style="font-weight:700">Internal platform</strong>
+            <p>Internal sales CRM built end to end in Django/DRF, Celery, Redis, and Next.js 16 (PWA). Runs an RBAC-scoped 54-tool MCP server with a 10-minute human-approval queue on writes, plus Instagram and WhatsApp AI responders with per-contact memory.</p>
+          </div>
+          <div class="crm-shots">
+            <button type="button" class="shot" aria-label="Enlarge Kotook CRM dashboard"><img loading="lazy" src="assets/img/products/crm.webp?v=2" alt="Kotook CRM dashboard"></button>
+            <button type="button" class="shot" aria-label="Enlarge Kotook CRM task list"><img loading="lazy" src="assets/img/products/crmtasks.webp?v=2" alt="Kotook CRM task list"></button>
+          </div>
+        </article>
+      </div>
+
+      <div class="secondary-work">
+        <p class="secondary-label">Other shipped products</p>
+        <div class="gallery-secondary">
+          <article class="product" id="daytoday">
+            <a href="https://daytodayproperties.com/en/" target="_blank" rel="noopener">
+              <div class="preview daytoday"><img loading="lazy" src="assets/img/products/daytoday-en.webp" alt="DayToDay Properties homepage in English"></div>
+              <h3>DayToDay Properties <span aria-hidden="true">↗</span></h3>
+              <span class="domain">daytodayproperties.com</span>
+            </a>
+            <p>Parent holding company site migrated from WordPress onto Next.js 16.5, Prisma 7, and PostgreSQL with Dubai property maps, ISR, and Desktop Lighthouse 98 (100 A11y/SEO).</p>
+          </article>
+          <article class="product">
+            <a href="https://irregularverbs.ir/" target="_blank" rel="noopener">
+              <div class="preview verbs"><img loading="lazy" src="assets/img/products/app28.webp" alt="Irregular Verbs practice screen"><img loading="lazy" src="assets/img/products/app10.webp" alt="Irregular Verbs flashcards"><img loading="lazy" src="assets/img/products/app42.webp" alt="Irregular Verbs progress"></div>
+              <h3>Irregular Verbs <span aria-hidden="true">↗</span></h3>
+              <span class="domain">irregularverbs.ir</span>
+            </a>
+            <p>244-verb learning product for Persian speakers with audio, flashcards, and offline quizzes across web (PWA), iOS, and Android.</p>
+          </article>
+          <article class="product">
+            <a href="https://app.gingerqa.com/" target="_blank" rel="noopener">
+              <div class="preview ginger"><img loading="lazy" src="assets/img/products/ginger.webp" alt="Ginger meal planner"></div>
+              <h3>Ginger <span aria-hidden="true">↗</span></h3>
+              <span class="domain">app.gingerqa.com</span>
+            </a>
+            <p>Subscription meal planner for Doha allowing diners to schedule dishes from partner restaurants across the week.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter engineering" id="ai-systems" aria-labelledby="engineering-heading">
+      <div class="chapter-head">
+        <div>
+          <p class="chapter-tag">System design &amp; applied AI</p>
+          <h2 id="engineering-heading">Engineering principles in production</h2>
+        </div>
+      </div>
+      <div class="perspective">
+        <p>Building a quick prototype is easier than ever, while dependable product quality in production still comes from sound system design, observability, and disciplined engineering. I build backend and AI systems with testing, monitoring, security, and evaluation wired in from day one.</p>
+      </div>
+      <h3 class="practice-heading">How I design backend and AI systems</h3>
+      <div class="decisions">
+        <details id="fundamentals" open>
+          <summary>Production fundamentals <span>Testing, logging, monitoring, security and backups</span></summary>
+          <p>Operational discipline ships alongside every feature: 1,500+ automated gateway-simulation tests, 204 CRM AI unit tests, structured logging, Prometheus/Grafana/Loki/Sentry alerting tied to SLOs, OpenTelemetry tracing, WAF and rate limits, HMAC-SHA256 webhook verification, and regular database backups.</p>
+        </details>
+        <details id="runtime">
+          <summary>System design &amp; concurrency <span>Data modeling, locks, pooling and multi-layer caching</span></summary>
+          <p>Architecture built for predictable behavior under peak load: PostgreSQL row-level locking (<code>select_for_update</code>) across multi-warehouse inventory, idempotent open-data ingestion jobs behind release gates, <code>psycopg3</code> connection pooling, and version-keyed Redis and CDN caching.</p>
+        </details>
+        <details id="tools">
+          <summary>MCP servers &amp; ChatGPT Apps SDK <span>Permissioned tools, interactive widgets and write approvals</span></summary>
+          <p>Built two stateless Streamable HTTP MCP servers at Kotook. The public server implements OpenAI's <strong>ChatGPT Apps SDK</strong> (<code>@modelcontextprotocol/ext-apps</code>) with versioned Mapbox, comparison, and DLD chart widgets behind strict CSP, reloading active database rows server-side so models cannot invent displayed prices.</p>
+          <p>Inside Kotook CRM, an RBAC-scoped <strong>54-tool MCP server</strong> bridges directly to DRF views with hashed bearer tokens, workspace isolation, immutable audit logs, and a 10-minute human-approval queue with transaction rollback on every write.</p>
+        </details>
+        <details id="llm-evaluation">
+          <summary>Prompt versioning &amp; evals <span>Code assertions, LLM-as-Judge and trial rollbacks</span></summary>
+          <p>Prompts and scoring rubrics are versioned like code, with pre-publish trial runs, one-click rollback, and zero-token rescoring when rubric weights change. Deterministic Python scorers verify schema validity, verbatim source quotes, grounded prices, and persisted DB writes (including <strong>54 adversarial CRM cases</strong>), paired with a calibrated LLM judge in MLflow.</p>
+          <p>Every evaluation run tracks prompt version, tool calls, latency, and token cost so quality regressions are caught before release.</p>
+        </details>
+        <details id="evidence">
+          <summary>Context, memory &amp; LLM safety <span>Prompt-injection defense, leak prevention and citations</span></summary>
+          <p>Combines targeted knowledge retrieval, per-contact long-term memory extraction for Instagram and WhatsApp responders, and workspace isolation with prompt-injection boundaries around untrusted web and chat inputs.</p>
+          <p>Both catalog validation and Greenness Index v3 require verifiable quotes traced back to their document or page before any update or sustainability score counts.</p>
+          <a href="#lab" class="demo-link">Try reviewing two sample catalog edits ↑</a>
+        </details>
+        <details id="cost">
+          <summary>Token efficiency &amp; fallback <span>Multi-provider resilience and clean inputs</span></summary>
+          <p>A declarative PydanticAI runtime coordinates ordered fallback chains across OpenAI and Gemini, caches PDF vision readings by file SHA-256, removes duplicate web copies before inference, and trims empty JSON keys in MCP payloads.</p>
+          <p>Interactive user chats take priority over background queues so upstream slowdowns never hold up live replies.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="chapter" id="opensource" aria-labelledby="projects-heading">
+      <div class="chapter-head"><h2 id="projects-heading">Open source</h2></div>
+      <div class="gallery">
+        <article class="product">
+          <div class="preview vectorlens"><button type="button" class="shot" aria-label="Enlarge VectorLens finding similar shoes from an image"><img loading="lazy" src="assets/img/products/vectorlens.webp" alt="VectorLens finding similar shoes from an image"></button></div>
+          <a href="https://github.com/mohsensalare/VectorLens" target="_blank" rel="noopener">
+            <h3>VectorLens <span aria-hidden="true">↗</span></h3>
+            <span class="domain">github.com/mohsensalare/VectorLens</span>
+          </a>
+          <p>Distributed FastAPI backend for multimodal text and image search on PostgreSQL and <code>pgvector</code>. Runs SigLIP 2 and LLMDet as isolated inference services behind Kafka and Celery with SSE progress streaming, pluggable S3/local storage, JWT auth, and RBAC.</p>
+        </article>
+        <article class="product">
+          <div class="preview prometric"><button type="button" class="shot" aria-label="Enlarge DjangoProMetric routes in the example app"><img loading="lazy" src="assets/img/products/prometric.webp" alt="DjangoProMetric routes in the example app"></button></div>
+          <a href="https://github.com/mohsensalare/DjangoProMetric" target="_blank" rel="noopener">
+            <h3>DjangoProMetric <span aria-hidden="true">↗</span></h3>
+            <span class="domain">github.com/mohsensalare/DjangoProMetric</span>
+          </a>
+          <p>Self-hosted observability dashboard that auto-discovers Django and DRF routes and joins per-endpoint traffic, latency, errors, and PostgreSQL metrics through pluggable Cloudflare, Sentry, and database providers.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 RECOGNITION -->
+    <section class="chapter" id="recognition" aria-labelledby="recognition-heading">
+      <div class="chapter-head">
+        <div>
+          <p class="chapter-tag">Recognition</p>
+          <h2 id="recognition-heading">AI Star 2024 · 2nd place overall</h2>
+        </div>
+        <span class="award-chip">Highest model-accuracy score</span>
+      </div>
+
+      <div class="award-meta" aria-label="Competition summary">
+        <div>
+          <span>Problem</span>
+          <p>Predictive fault detection and classification for industrial cooling equipment.</p>
+        </div>
+        <div>
+          <span>Pipeline</span>
+          <p>Feature engineering, training, and tuning over vibration, acoustic, and temperature sensor streams.</p>
+        </div>
+        <div>
+          <span>Outcome</span>
+          <p>Highest model-accuracy score against university and industry teams; 2nd place overall (2-person team).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 WRITING -->
+    <section class="chapter" id="writing" aria-labelledby="writing-heading">
+      <div class="chapter-head">
+        <div>
+          <p class="chapter-tag">Writing</p>
+          <h2 id="writing-heading">System design notes</h2>
+        </div>
+        <a href="blog/" class="quiet-link">All notes →</a>
+      </div>
+
+      <div class="essay-list">
+        <a class="essay-row" href="blog/why-your-database-is-choking.html">
+          <img src="assets/img/blog/db-btree-vs-lsm.jpg" width="1024" height="559" alt="Random B-tree writes and sequential LSM tree writes" loading="lazy">
+          <div>
+            <h3>What is actually slowing your database down?</h3>
+            <p>ACID costs, B-Trees vs LSM Trees, compaction, Bloom filters, and the trade-offs behind each.</p>
+          </div>
+          <span class="essay-meta">11 min ↗</span>
+        </a>
+        <a class="essay-row" href="blog/why-kafka-is-fast.html">
+          <img src="assets/img/blog/kafka-combined.jpg" width="1024" height="572" alt="Kafka's sequential writes and zero-copy reads" loading="lazy">
+          <div>
+            <h3>Kafka is fast for surprisingly ordinary reasons</h3>
+            <p>Sequential I/O, the OS page cache, and zero-copy transfers explain most of the story.</p>
+          </div>
+          <span class="essay-meta">8 min ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT + UNDER THE HOOD COLOPHON -->
+    <section class="chapter contact-chapter" id="contact" aria-labelledby="contact-heading">
+      <p class="chapter-tag">Contact</p>
+      <h2 id="contact-heading">Get in touch</h2>
+      <p class="prose">
+        I'm looking for a hands-on Senior Backend or Applied AI role building reliable infrastructure or production agent systems. Open to EU relocation (visa sponsorship) and international remote work.
+      </p>
+      <div class="contact-row">
+        <a href="mailto:mohsensalare@gmail.com" class="btn-solid">mohsensalare@gmail.com</a>
+        <button type="button" class="btn-outline" id="copyEmailBtn" data-email="mohsensalare@gmail.com">Copy email</button>
+        <a href="https://www.linkedin.com/in/mohsensalare" target="_blank" rel="noopener" class="btn-outline">LinkedIn ↗</a>
+        <a href="assets/MohsenSalari-Resume.pdf?v=21" target="_blank" rel="noopener" class="btn-outline">Résumé PDF ↗</a>
+      </div>
+
+      <footer class="colophon">
+        <span>© 2026 Mohsen Salari · B.Sc. Software Engineering, Fasa University (ranked 4th)</span>
+        <button id="cmdOpenBtn" type="button">Quick actions</button>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<!-- ⌘K COMMAND PALETTE -->
+<div class="cmd-backdrop" id="cmdBackdrop" role="dialog" aria-modal="true" aria-label="Quick command palette" aria-hidden="true">
+  <div class="cmd-dialog">
+    <div class="cmd-head">
+      <span class="cmd-prompt" aria-hidden="true">&gt;_</span>
+      <input type="text" id="cmdInput" placeholder="Jump to section, run a demo, or copy email…" autocomplete="off" spellcheck="false" />
+      <kbd>ESC</kbd>
+    </div>
+    <ul class="cmd-list" id="cmdList" role="listbox"></ul>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">✕</button>
+  <figure class="lightbox-figure">
+    <img alt="" />
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+</div>
+
+<script src="assets/js/i18n-fa.js?v=8"></script>
+<script src="assets/js/main.js?v=14"></script>
+</body>
+</html>

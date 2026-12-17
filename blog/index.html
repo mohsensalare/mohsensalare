@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Writing — Mohsen Salari</title>
+<meta name="description" content="Notes on backend engineering, distributed systems, and putting AI into production by Mohsen Salari." />
+<meta name="author" content="Mohsen Salari" />
+<meta name="theme-color" content="#f7f7f4" />
+<link rel="canonical" href="https://mohsensalare.ir/blog/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Mohsen Salari" />
+<meta property="og:url" content="https://mohsensalare.ir/blog/" />
+<meta property="og:title" content="Writing — Mohsen Salari" />
+<meta property="og:description" content="Notes on backend engineering, distributed systems, and putting AI into production." />
+<meta property="og:image" content="https://mohsensalare.ir/assets/img/mohsen.jpg" />
+<script>
+(function(){var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);})();
+</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f4c81'/><text x='50' y='67' font-size='48' font-family='sans-serif' font-weight='700' fill='%23ffffff' text-anchor='middle'>MS</text></svg>" />
+<link rel="stylesheet" href="../assets/css/style.css?v=7" />
+</head>
+<body>
+
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header class="blog-nav">
+  <div class="blog-nav-inner">
+    <a href="../index.html" class="blog-brand">Mohsen Salari</a>
+    <nav class="blog-nav-links" aria-label="Main navigation">
+      <a href="../index.html#work">Experience</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="index.html" aria-current="page">Writing</a>
+      <a href="../assets/MohsenSalari-Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+      <button type="button" class="theme-btn" id="themeBtn" aria-label="Switch color theme" title="Toggle theme"></button>
+    </nav>
+  </div>
+</header>
+
+<main class="blog-wrap">
+  <p class="chapter-tag">Writing</p>
+  <h1>System design notes</h1>
+  <p class="blog-lead">I write when I have had to understand something well enough to explain it clearly: mostly databases, distributed systems, and production performance.</p>
+
+  <div class="essay-list">
+    <a class="essay-row" href="why-your-database-is-choking.html">
+      <img src="../assets/img/blog/db-btree-vs-lsm.jpg" width="1024" height="559" alt="Random B-tree writes and sequential LSM tree writes" loading="lazy">
+      <div>
+        <h3>What is actually slowing your database down?</h3>
+        <p>ACID costs, B-Trees vs LSM Trees, compaction, Bloom filters, and the trade-offs behind each.</p>
+      </div>
+      <span class="essay-meta">11 min ↗</span>
+    </a>
+    <a class="essay-row" href="why-kafka-is-fast.html">
+      <img src="../assets/img/blog/kafka-combined.jpg" width="1024" height="572" alt="Kafka’s sequential writes and zero-copy reads" loading="lazy">
+      <div>
+        <h3>Kafka is fast for surprisingly ordinary reasons</h3>
+        <p>Sequential I/O, the OS page cache, and zero-copy transfers explain most of the story.</p>
+      </div>
+      <span class="essay-meta">8 min ↗</span>
+    </a>
+  </div>
+</main>
+
+<footer class="blog-footer">
+  <div class="blog-footer-inner">
+    <span>© 2026 Mohsen Salari</span>
+    <span><a href="../index.html">Home</a> · <a href="https://github.com/mohsensalare" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js?v=4"></script>
+</body>
+</html>
